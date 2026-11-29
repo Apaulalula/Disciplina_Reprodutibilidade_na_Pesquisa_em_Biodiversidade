@@ -38,7 +38,7 @@ website:
         contents: 
         - section: "Fundamentos da ciência aberta"
           contents:
-          - text: "Reprodutibilidade em projetos e pesquisas científicas"
+          - text: "Ciência Aberta e Reprodutibilidade na pesquisa"
             href: aulas/01_ciencia_aberta/index.qmd
         - section: "Gestão de projetos e dados abertos"
           contents:

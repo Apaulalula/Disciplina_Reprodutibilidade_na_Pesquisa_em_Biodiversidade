@@ -3,7 +3,7 @@ title: "Literatura e recursos adicionais"
 bibliography: references.bib
 ---
 
-Aqui vocês irão encontrar materiais sobre ciência aberta, reprodutibilidade e outros assuntos relacionados.
+Aqui vocês encontrarão materiais sobre ciência aberta, reprodutibilidade e outros assuntos relacionados.
 
 ## Artigos
 
@@ -53,11 +53,19 @@ Youngflesh, C. (2018). MCMCvis: Tools to Visualize, Manipulate, and Summarize MC
 
 - UNESCO. (2022). Recomendação da UNESCO sobre Ciência Aberta. \[Online\]. doi: 10.54677/XFFX3334
 
+- Guia de uso do GitHub: <https://happygitwithr.com/>
+
+- The Turing Way Community, & Scriberia. (2024). *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. <https://book.the-turing-way.org/>
+
+- Curso Ciência Aberta Fiocruz: <https://campusvirtual.fiocruz.br/portal/?q=formacao-modular/ciencia-aberta>
+
 <!-- -->
 
 - Redes de ciência aberta e reprodutibilidade:
 
   - <https://www.reprodutibilidade.org/recursos>
+
+  - <https://forrt.org/>
 
   - <https://rkofreitag.github.io/aberta.html>
 
@@ -86,10 +94,6 @@ Youngflesh, C. (2018). MCMCvis: Tools to Visualize, Manipulate, and Summarize MC
   - <https://www.treebase.org/treebase-web/home.html>
 
 - Outras ferramentas:
-
-  - <https://happygitwithr.com/>
-
-  - <https://campusvirtual.fiocruz.br/portal/?q=formacao-modular/ciencia-aberta>
 
   - <https://osf.io/vkhbt/files/wmakh>
 

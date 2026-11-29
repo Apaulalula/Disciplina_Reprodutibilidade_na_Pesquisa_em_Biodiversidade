@@ -1,5 +1,5 @@
 ---
-title: "Em construção"
+title: "Ciência Aberta e Reprodutibilidade na pesquisa"
 author: "Ana Paula Lula Costa"
 format:
   html:
@@ -10,4 +10,66 @@ format:
 bibliography: references.bib
 ---
 
-# 
+# Objetivos da aula
+
+O principal objetivo, neste primeiro momento, é revisitarmos conceitos relacionados **à ciência aberta e à reprodutibilidade na pesquisa**. Aqui, discutiremos os conceitos de ciência, de conhecimento científico e sua relação com outras epistemologias; os conceitos de reprodutibilidade, replicabilidade, robustez e generalizabilidade; bem como os principais desafios que as pesquisas em ecologia e evolução enfrentam atualmente.
+
+**Por fim**, abordaremos o conceito de **ciência** **aberta** como um novo paradigma do fazer científico e discutiremos como adentrar nesse movimento, que preza pela transparência, democratização, equidade, diversidade e inclusão.
+
+## Conhecimento científico:
+
+O conceito de ciência moderna parte de uma estrutura sistemática de investigação e observação do mundo, tendo o método científico como a base que produz o conhecimento considerado mais confiável possível. O saber científico parte de um conjunto de atributos que o distingue dos demais:
+
+- sistematicidade;
+
+- racionalidade;
+
+- objetividade;
+
+- verificabilidade;
+
+- comunalidade.
+
+A reprodutibilidade é reconhecida como a pedra angular da ciência moderna, uma vez que permite a validação e o reúso de achados publicados. Ela tem sido uma das principais ferramentas utilizadas para estabelecer a validade e a importância desses resultados.
+
+## Ciência Aberta:
+
+A Ciência Aberta é um movimento pela transparência, pela democratização do acesso a recursos de pesquisa, pela equidade e pelo livre fluxo de informações em todas as etapas do processo científico. Ela defende a ideia de que a pesquisa científica, especialmente aquela financiada por recursos públicos, deve ser compartilhada de forma livre e acessível para maximizar seu impacto (UNESCO, 2021).
+
+## Textos para debate:
+
+- [**O Nobel retrata a ciência mundial?**](https://www1.folha.uol.com.br/blogs/ciencia-fundamental/2026/10/o-nobel-retrata-a-ciencia-mundial.shtml)**,** Rossana Soletti, 2026.
+
+- [**Como avaliar cientistas?**](https://www1.folha.uol.com.br/blogs/ciencia-fundamental/2025/12/como-avaliar-cientistas.shtml), Kleber Neves, 2025.
+
+- [**O Oscar do microscopista**](https://www1.folha.uol.com.br/blogs/ciencia-fundamental/2022/05/o-oscar-do-microscopista.shtml), Olavo Amaral, 2022.
+
+- [**A roupa invisível da revisão por pares**](https://cienciafundamental.blogfolha.uol.com.br/2021/06/19/a-roupa-invisivel-da-revisao-por-pares/), Olavo Amaral, 2021.
+
+## Referência usadas na aula:
+
+Hohenberg, P. C. (2017). What is science?. *arXiv preprint arXiv:1704.01614*.
+
+Gilberto Correa Da Silva, J., 2022. Science and Scientific Method. IJSR 11, 621–633. <https://doi.org/10.21275/SR22412084104>
+
+Goodman, S.N., Fanelli, D., Ioannidis, J.P.A., 2016. What does research reproducibility mean? Sci. Transl. Med. 8. <https://doi.org/10.1126/scitranslmed.aaf5027>
+
+[[Baker, M.]{.underline}](https://www.google.com/search?kgmid=%2Fg%2F11hccvsxxv&q=baker+2016+reproducibility+reference+baker%2C+m.) (2016). 1,500 scientists lift the lid on reproducibility. [Nature](https://www.nature.com/articles/533452a), 533(7604), 452–454. https://doi.org/10.1038/533452a
+
+The Turing Way Community, & Scriberia. (2024). *Illustrations from The Turing Way: Shared under CC-BY 4.0 for reuse*. Zenodo. [**10.5281/ZENODO.3332807**](https://doi.org/10.5281/ZENODO.3332807). <https://book.the-turing-way.org/>
+
+FORRT \> Framework for Open and Reproducible Research Training. <https://forrt.org/>
+
+The Brazilian Reproducibility Initiative, 2026. https://www.biorxiv.org/content/10.1101/2025.04.02.645026v5
+
+Powers, S.M., Hampton, S.E., 2019. Open science, reproducibility, and transparency in ecology. Ecological Applications 29, e01822. <https://doi.org/10.1002/eap.1822>
+
+Purgar, M., Klanjscek, T., Culina, A., 2022. Quantifying research waste in ecology. Nat Ecol Evol 6, 1390–1397. <https://doi.org/10.1038/s41559-022-01820-0>
+
+Fraser, H., Parker, T., Nakagawa, S., Barnett, A., Fidler, F., 2018. Questionable research practices in ecology and evolution. PLoS ONE 13, e0200303. <https://doi.org/10.1371/journal.pone.0200303>
+
+Culina, A., Van Den Berg, I., Evans, S., Sánchez-Tójar, A., 2020. Low availability of code in ecology: A call for urgent action. PLoS Biol 18, e3000763. <https://doi.org/10.1371/journal.pbio.3000763>
+
+UNESCO, 2021. Recomendação da UNESCO sobre Ciência Aberta. UNESCO. <https://doi.org/10.54677/XFFX3334>
+
+Gould, E., Jones, C.S., Yen, J.D.L., Fraser, H.S., Wootton, H.F., Good, M.K., Duncan, D.H., Hauser, C.E., Wintle, B.C., Rumpff, L., 2026. ‘But I can’t preregister my research’: Improving the reproducibility and transparency of ecology and conservation with adaptive preregistration for model‐based research. Methods Ecol Evol 2041–210x.70311. <https://doi.org/10.1111/2041-210x.70311>
