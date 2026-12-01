@@ -60,6 +60,8 @@ website:
             href: aulas/06_git_github_basics/index.qmd
           - text: "Viajando no tempo"
             href: aulas/07_navegando_versoes/index.qmd
+          - text: "Trabalho colaborativo"
+            href: aulas/09_trabalho_colaborativo/index.qmd
           - text: "Glossário do versionamento"
             href: aulas/glossario/index.qmd
         - section: "Comunicação Científica Aberta"
